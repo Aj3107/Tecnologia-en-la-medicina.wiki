@@ -27,6 +27,8 @@ Otra opción para sustituir partes del cuerpo son las técnicas de impresión 3D
 
 En cuanto a piel, hay técnicas como autoinjerto mallado, cultivos de la propia piel del paciente, injertos de piel de cadáver y productos sintéticos.
 
+![](http://4.bp.blogspot.com/-gGkrWEp4d-8/VoFs9NRIbEI/AAAAAAAABDw/7w3gyru5nbY/s1600/%25C3%2593rgano-Bi%25C3%25B3nico-el-futuro-de-los-trasplantes-humanos%2Bfull%2Baprendizaje.jpg)
+
 **Examen cerebral**
 
 Ya es posible saber con años de anticipación si una persona tiene riesgo de sufrir alzhéimer: una resonancia magnética del cerebro visualiza los depósitos de proteína betaminoides (posible causante de este mal). Esta tecnología tiene éxito en EE. UU. y está próxima a llegar al país. Lo que sí está disponible en clínicas de Colombia, como la Fundación Santa Fe, es un equipo que permite a los especialistas -en casos de tumores de la cabeza- ver las vías del cerebro y concluir qué tan afectadas podrían llegar a resultar áreas como la del lenguaje para hacer cirugías más precisas. Cuando se trata de un paciente en estado de coma, la resonancia permite saber qué tan conservado está el cerebro.
